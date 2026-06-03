@@ -1,0 +1,36 @@
+============================================================
+BOBA BAY AREA - EDA Summary
+============================================================
+
+Total shops: 2465
+Cities covered: 85
+Zip codes: 184
+
+--- Ratings ---
+Mean rating: 3.85
+Median rating: 4.0
+Shops rated 4.5+: 418 (17.0%)
+
+--- Competition ---
+Avg competitors in 0.5 mi: 13.7
+Avg competitors in 1 mi: 25.5
+Most competitive zip: Berkeley (79 in 0.5 mi)
+
+--- Top 5 Cities ---
+  San Francisco: 305 shops
+  San Jose: 223 shops
+  Oakland: 137 shops
+  Berkeley: 116 shops
+  Milpitas: 108 shops
+
+--- Top 10 Opportunity Zones ---
+  ZIP 94582 (San Ramon): 1 shops, score=0.77
+  ZIP 95120 (San Jose): 1 shops, score=0.62
+  ZIP 94303 (Palo Alto): 1 shops, score=0.54
+  ZIP 95127 (San Jose): 2 shops, score=0.50
+  ZIP 95148 (San Jose): 3 shops, score=0.49
+  ZIP 94509 (Antioch): 1 shops, score=0.48
+  ZIP 95111 (San Jose): 2 shops, score=0.48
+  ZIP 94131 (San Francisco): 1 shops, score=0.46
+  ZIP 95138 (San Jose): 1 shops, score=0.45
+  ZIP 95124 (San Jose): 3 shops, score=0.39

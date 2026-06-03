@@ -1,0 +1,13 @@
+# data (too large / contains API keys)
+data/raw/
+
+# python
+__pycache__/
+*.pyc
+.env
+
+# jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store

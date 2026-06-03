@@ -1,0 +1,8 @@
+pandas
+requests
+folium
+geopandas
+matplotlib
+seaborn
+scikit-learn
+streamlit

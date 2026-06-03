@@ -1,0 +1,137 @@
+============================================================
+BOBA BAY AREA - Modeling Results
+============================================================
+
+Linear Regression:
+  RMSE: 0.5292
+  MAE:  0.3967
+  R2:   0.0993
+  CV R2: 0.0441 (+/- 0.0166)
+
+Ridge Regression:
+  RMSE: 0.5292
+  MAE:  0.3967
+  R2:   0.0994
+  CV R2: 0.0442 (+/- 0.0166)
+
+Random Forest ** BEST **:
+  RMSE: 0.5239
+  MAE:  0.3960
+  R2:   0.1171
+  CV R2: 0.1013 (+/- 0.0402)
+
+Gradient Boosting:
+  RMSE: 0.5418
+  MAE:  0.4135
+  R2:   0.0559
+  CV R2: -0.0181 (+/- 0.0496)
+
+
+============================================================
+TOP 15 LOCATIONS TO OPEN A BOBA SHOP
+============================================================
+
+#1: Palo Alto (ZIP 94303)
+    Predicted Rating: 4.04
+    Current Shops: 1 (0.21 per 10k)
+    Population: 48,487
+    Median Income: $133,686
+    Opportunity Score: 2.473
+
+#2: San Rafael (ZIP 94903)
+    Predicted Rating: 4.15
+    Current Shops: 1 (0.32 per 10k)
+    Population: 31,150
+    Median Income: $111,423
+    Opportunity Score: 2.463
+
+#3: San Francisco (ZIP 94131)
+    Predicted Rating: 4.08
+    Current Shops: 1 (0.34 per 10k)
+    Population: 29,437
+    Median Income: $181,329
+    Opportunity Score: 2.427
+
+#4: San Jose (ZIP 95125)
+    Predicted Rating: 4.32
+    Current Shops: 4 (0.75 per 10k)
+    Population: 53,478
+    Median Income: $128,452
+    Opportunity Score: 2.42
+
+#5: Antioch (ZIP 94509)
+    Predicted Rating: 3.81
+    Current Shops: 1 (0.14 per 10k)
+    Population: 71,669
+    Median Income: $71,905
+    Opportunity Score: 2.407
+
+#6: San Jose (ZIP 95126)
+    Predicted Rating: 4.16
+    Current Shops: 2 (0.55 per 10k)
+    Population: 36,457
+    Median Income: $116,063
+    Opportunity Score: 2.407
+
+#7: San Jose (ZIP 95127)
+    Predicted Rating: 4.02
+    Current Shops: 2 (0.32 per 10k)
+    Population: 63,103
+    Median Income: $110,887
+    Opportunity Score: 2.407
+
+#8: San Jose (ZIP 95117)
+    Predicted Rating: 4.01
+    Current Shops: 1 (0.35 per 10k)
+    Population: 28,832
+    Median Income: $107,972
+    Opportunity Score: 2.384
+
+#9: Redwood City (ZIP 94062)
+    Predicted Rating: 4.35
+    Current Shops: 3 (1.12 per 10k)
+    Population: 26,847
+    Median Income: $203,000
+    Opportunity Score: 2.38
+
+#10: San Jose (ZIP 95124)
+    Predicted Rating: 4.1
+    Current Shops: 3 (0.57 per 10k)
+    Population: 52,442
+    Median Income: $165,344
+    Opportunity Score: 2.352
+
+#11: Concord (ZIP 94518)
+    Predicted Rating: 4.24
+    Current Shops: 3 (1.06 per 10k)
+    Population: 28,201
+    Median Income: $105,222
+    Opportunity Score: 2.339
+
+#12: Contra Costa Centre (ZIP 94597)
+    Predicted Rating: 4.17
+    Current Shops: 2 (0.84 per 10k)
+    Population: 23,725
+    Median Income: $133,930
+    Opportunity Score: 2.339
+
+#13: San Mateo (ZIP 94402)
+    Predicted Rating: 4.13
+    Current Shops: 2 (0.74 per 10k)
+    Population: 27,188
+    Median Income: $170,688
+    Opportunity Score: 2.329
+
+#14: Redwood City (ZIP 94061)
+    Predicted Rating: 4.25
+    Current Shops: 5 (1.31 per 10k)
+    Population: 38,255
+    Median Income: $131,140
+    Opportunity Score: 2.319
+
+#15: Oakland (ZIP 94602)
+    Predicted Rating: 4.25
+    Current Shops: 4 (1.27 per 10k)
+    Population: 31,451
+    Median Income: $115,087
+    Opportunity Score: 2.318
