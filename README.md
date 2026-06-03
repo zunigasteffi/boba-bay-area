@@ -56,7 +56,7 @@ You'll need your own API keys (both are free):
 - **Census Bureau API:** [api.census.gov/data/key_signup.html](https://api.census.gov/data/key_signup.html)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/boba-bay-area.git
+git clone https://github.com/zunigasteffi/boba-bay-area.git
 cd boba-bay-area
 pip install -r requirements.txt
 ```
